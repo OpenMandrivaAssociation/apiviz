@@ -46,8 +46,8 @@ This package contains the API documentation for %{name}.
 
 %prep
 %setup -q -n apiviz-%{namedversion}
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 
 find -name '*.class' -exec rm -f '{}' \;
 find -name '*.jar' -exec rm -f '{}' \;
